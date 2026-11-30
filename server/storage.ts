@@ -2824,6 +2824,100 @@ Tristan
         publishedAt: new Date("2026-11-23"),
         tags: ["Christmas", "visitors", "manners", "North Brisbane"],
         slug: "dog-christmas-visitors-brisbane"
+      },
+      {
+        title: "How to get your puppy comfortable with handling before the vet needs to",
+        metaTitle: "How to get your puppy comfortable with handling before the vet needs to | Canine Confidence Brisbane",
+        author: "Tristan",
+        excerpt: "How I teach puppies to accept paws, ears, mouth and nail trims calmly, so vet, groomer and nail-trim days in Brisbane are no big deal.",
+        content: `# How to get your puppy comfortable with handling before the vet needs to
+
+Every dog is going to be touched in ways they don't love at some point. Nail trims, vet checks, grooming, a toddler grabbing a handful of fur, someone catching their collar in a hurry. None of that is unusual. What decides how it goes is whether your dog learnt, while they were young, that being handled is no big deal.
+
+That's what handling practice is for. It isn't just about getting your puppy to put up with it. It's about teaching them to stay calm and trust your hands, so that when the vet lifts an ear or the groomer picks up a paw, it's something they've done many times before.
+
+It's one of the sections in the puppy raising guide I give owners in my [Confident Start puppy program](https://www.canineconfidence.com.au/puppy), and this is how I teach it.
+
+## Start before you need it
+
+The best time to start is now. Before the vet needs to look in their ears, and before their nails get long enough to click on the tiles. Your puppy's social learning window closes fast, and comfort with touch is best built before about 16 weeks. Don't wait until there's a problem.
+
+Done early and done properly, handling practice prevents a lot of problems later: fighting during nail trims, struggling during grooming, resisting health checks, and startling or snapping when someone touches them unexpectedly.
+
+## The one rule that makes it work
+
+**Let go when your puppy is calm, not while they're wriggling.**
+
+This is where most people go wrong, and it's completely understandable. Your puppy squirms, you feel bad, you let go. But from the puppy's side, the lesson is clear: fighting it makes it stop. Next time they'll fight sooner and harder.
+
+So keep the touch gentle and short, and wait. Release the moment they stop pulling and go still, even if it's only for a second. That way calm is what ends it, not struggling.
+
+If you've worked through [teaching your dog to settle at home](https://www.canineconfidence.com.au/blog/how-to-teach-your-dog-to-settle-brisbane), it's the same idea. Protesting never gets them out of it.
+
+## Where to touch
+
+Work through these over time, one or two areas a day:
+
+- Front and back paws, one at a time
+- Ears: outside, inside and a gentle lift
+- Tail: a light hold and slow movement
+- Mouth: lift the lips and gently touch the gums
+- The collar and neck area
+- Legs, belly and chest
+
+## How I teach it, step by step
+
+1. **Stay calm and neutral.** No silly voices and no fuss. Calmly touch, then move on. The less of a big deal you make it, the less of a big deal it is to them.
+2. **Start with a brief touch, then release.** One or two seconds is enough at first. Let go as if it's nothing, but only once your puppy is calm.
+3. **Build up the time slowly.** As your puppy relaxes, hold a little longer. Then add gentle movement, like bending a leg, lifting a lip or a few strokes with a soft brush.
+4. **Add the things the vet and groomer will do.** Once that's easy, gently touch around the eyes, add mild pressure like a vet would, and bring in a soft brush, a nail file and a toothbrush. Then practise a mock vet exam: stand still, hold a paw, look in the ears.
+5. **Keep sessions short.** Two or three minutes a day is ideal. Pick one or two body parts and rotate through the rest over the week. Always finish while your puppy is calm, not while they're fussing.
+
+A good time is after a toilet break and a short play, when they've had a chance to burn off a bit of energy but aren't overtired. A quiet evening on the lounge room floor works well too.
+
+## Take it to new places, one step at a time
+
+A puppy who is fine having their paws touched on your lounge room floor hasn't necessarily learnt that it's fine everywhere. So once it's easy at home, change one thing at a time:
+
+1. Different rooms in the house, then lifted onto a table or bench, the way a vet or groomer will do it.
+2. The back yard or the driveway.
+3. A quick paw or ear check on a quiet walk, on the footpath or a park bench.
+4. Somewhere busier, like a cafe or the foreshore in Sandgate, once the quiet spots are easy.
+5. Other people: family first, then a friend, then someone new, if your puppy is ready.
+
+If it falls apart in a new place, that's normal. Go back to shorter, lighter touches there, and build it up again with the same rules as at home. Don't jump straight to busy places because it's going well in the lounge room.
+
+## Praise first, food when it's needed
+
+For most puppies I build this with calm praise and affection, not a stream of treats. The aim is for being touched to feel normal, not to become a food game.
+
+Food comes in when a puppy already has a clear worry about being touched, for example if they pull their paw away every time, or start avoiding your hand. Then I use counter-conditioning: the touch reliably predicts something good. I start with a touch they can easily cope with, pair it with food, and only move closer to the worrying area or hold for longer once they're relaxed at the current step. That happens over days and weeks, not one session.
+
+## Watch for signs you're going too fast
+
+Lip licking, freezing, a tucked tail, wide eyes or turning away all mean you're asking for too much. That's not failure. Take a step back, make it easier, and come back to it later with less pressure. Your puppy should finish each session calm.
+
+## Who does the handling
+
+Handling practice is a job for adults. With kids in the house, it's the opposite rule: no grabbing paws, ears, tails or collars, no hugging, and no climbing on the dog. Gentle strokes only, and let the dog come to them. Your puppy needs to know you'll step in for them, and that trust is part of what makes them comfortable being handled in the first place.
+
+## If your dog is already worried about being touched
+
+If your dog is older and already struggles with nail trims, ears or the vet, the same principles apply, but it's a more careful job, and pushing through usually makes it worse. If that sounds like your dog, have a look at my [behaviour and obedience training](https://www.canineconfidence.com.au/behaviour-obedience) and get in touch before the next vet visit rather than after it.
+
+## Where this fits
+
+Handling is one part of raising a puppy who can cope with the world. It works alongside calm exposure to new places and people (I wrote about [why puppy socialisation isn't about meeting more dogs](https://www.canineconfidence.com.au/blog/puppy-socialisation-not-about-meeting-more-dogs)) and plenty of rest, because an overtired puppy finds everything harder (more on that in [tired isn't the same as fulfilled](https://www.canineconfidence.com.au/blog/tired-isnt-the-same-as-fulfilled)).
+
+If you've got a new puppy and want help getting these foundations in place at home, I come to you across North Brisbane, including [Aspley](https://www.canineconfidence.com.au/dog-training-aspley), [Chermside](https://www.canineconfidence.com.au/dog-training-chermside) and [Sandgate](https://www.canineconfidence.com.au/dog-training-sandgate). Have a look at [The Confident Start Program](https://www.canineconfidence.com.au/puppy), or [book a free 15-minute phone call](https://canineconfidence.simplybook.net/) and I'll talk it through with you.
+
+Tristan
+`,
+        imageUrl: "/attached_assets/puppy-handling-brisbane-hero.webp",
+        readTime: "6 min read",
+        publishedAt: new Date("2026-11-30"),
+        tags: [],
+        slug: "puppy-handling-vet-groomer-brisbane"
       }
     ];
 
