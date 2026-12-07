@@ -84,9 +84,9 @@ export const STATIC_META: Record<string, PageMeta> = {
     canonicalPath: "/faq",
   },
   "/dog-training-chermside": {
-    title: "Chermside Dog Training | Canine Confidence",
+    title: "Dog Training Chermside & Kedron | Canine Confidence",
     description:
-      "Professional dog training in Chermside, Kedron & Stafford Heights. Urban dog training for apartment living, elevator etiquette, and real-world proofing at 7th Brigade Park.",
+      "Professional in-home dog training. I come to you in Chermside and across North Brisbane. 39 Google reviews. Book a free 15-minute call.",
     canonicalPath: "/dog-training-chermside",
   },
   "/dog-training-sandgate": {
@@ -102,15 +102,15 @@ export const STATIC_META: Record<string, PageMeta> = {
     canonicalPath: "/dog-training-northgate",
   },
   "/dog-training-aspley": {
-    title: "Dog Training Aspley | Canine Confidence",
+    title: "Dog Training Aspley & Carseldine | Canine Confidence",
     description:
-      "Personalised dog training in Aspley, Carseldine and Bridgeman Downs. In-home coaching and local training around Marchant Park and everyday distractions.",
+      "Professional in-home dog training. I come to you in Aspley and across North Brisbane. 39 Google reviews. Book a free 15-minute call.",
     canonicalPath: "/dog-training-aspley",
   },
   "/dog-training-ascot": {
-    title: "Dog Training Ascot | Canine Confidence",
+    title: "Dog Training Ascot, Hamilton & Hendra | Canine Confidence",
     description:
-      "Personalised dog training in Ascot, Hamilton and Hendra. In-home coaching and local training for calm walks, cafe manners and everyday city distractions.",
+      "Professional in-home dog training. I come to you in Ascot and across North Brisbane. 39 Google reviews. Book a free 15-minute call.",
     canonicalPath: "/dog-training-ascot",
   },
   "/local-resources": {
