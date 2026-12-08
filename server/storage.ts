@@ -2944,7 +2944,9 @@ Stick to grass and shade where you can. A loop of a shady park is a lot kinder t
 
 Dogs cool themselves mostly by panting, and in Brisbane humidity that doesn't work as well as it should. Flat-faced breeds, older dogs, overweight dogs and thick-coated dogs struggle the most.
 
-If he's panting hard, slowing down, lagging behind or looking for shade, that's your cue to head home. Heavy panting that won't settle, thick drool, very red gums, wobbliness or vomiting are signs of heat stress. The one I watch for most is the tongue. If it's really fat and hanging out the side of his mouth, cool him down right away. Get him somewhere cool, wet him down with cool (not icy) water and call your vet straight away.
+If he's panting hard, slowing down, lagging behind or looking for shade, that's your cue to head home. The one I watch for most is the tongue. If it's really fat and hanging out the side of his mouth, that's the point to finish the exercise. He doesn't need a vet for that, but if you keep going past it, that's when things start to go wrong.
+
+Heavy panting that won't settle, thick drool, very red gums, wobbliness or vomiting are signs of heat stress. Get him somewhere cool, wet him down with cool (not icy) water and call your vet straight away.
 
 ### What to do on the days it's too hot to walk
 
