@@ -2918,6 +2918,59 @@ Tristan
         publishedAt: new Date("2026-11-30"),
         tags: [],
         slug: "puppy-handling-vet-groomer-brisbane"
+      },
+      {
+        title: "Walking your dog in a Brisbane summer: hot footpaths, heat and what to do instead",
+        metaTitle: "Walking your dog in a Brisbane summer: hot footpaths, heat and what to do instead | Canine Confidence Brisbane",
+        author: "Tristan",
+        excerpt: "Hot footpaths, humid afternoons and a dog who still needs an outlet. How I handle summer walks in North Brisbane, and what to do on the days it's too hot.",
+        content: `# Walking your dog in a Brisbane summer: hot footpaths, heat and what to do instead
+
+December in Brisbane means sticky mornings, afternoon storms and footpaths you could fry an egg on by lunchtime. Your dog still needs an outlet through all of it. The trick is changing when and how you give it to him, so summer doesn't turn into weeks of a bored dog bouncing off the walls.
+
+### The 7-second footpath test
+
+Before you head out, put the back of your hand flat on the footpath and hold it there for seven seconds. If you can't keep it there comfortably, it's too hot for your dog's paws.
+
+Bitumen, concrete and pavers soak up heat all day and hang onto it well after the sun goes down. A walk that feels fine to you in thongs can still be rough on bare pads, so do the test even on evenings that feel cool.
+
+### When to walk
+
+Through summer I walk early, before the sun has had a chance to heat everything up, or late once the ground has had time to cool. I avoid the middle of the day altogether.
+
+Stick to grass and shade where you can. A loop of a shady park is a lot kinder than a lap of the shops on hot concrete. Carry water for both of you, and on the really hot days, shorten the walk. Let him sniff more and cover less ground. A slow sniffy walk still does him a lot of good.
+
+### Know the warning signs
+
+Dogs cool themselves mostly by panting, and in Brisbane humidity that doesn't work as well as it should. Flat-faced breeds, older dogs, overweight dogs and thick-coated dogs struggle the most.
+
+If he's panting hard, slowing down, lagging behind or looking for shade, that's your cue to head home. Heavy panting that won't settle, thick drool, very red gums, wobbliness or vomiting are signs of heat stress. The one I watch for most is the tongue. If it's really fat and hanging out the side of his mouth, cool him down right away. Get him somewhere cool, wet him down with cool (not icy) water and call your vet straight away.
+
+### What to do on the days it's too hot to walk
+
+A walk is only one way to meet a dog's needs. I've written before about why [a tired dog isn't the same as a fulfilled dog](https://www.canineconfidence.com.au/blog/tired-isnt-the-same-as-fulfilled). Hot days are a good chance to work on the second one.
+
+**Sniffing work.** Scatter part of his dinner on the grass in a shady spot, or hide a few treats around the lounge room and let him find them. Ten minutes of using his nose wears him out more than you'd expect.
+
+**Short training sessions.** A few minutes on sits, downs, place or something new. Learning is hard work for a dog's brain, and it's a good use of time inside with the fan on. There's more on this in my post on [fulfilling your dog's mind](https://www.canineconfidence.com.au/blog/lifestyle-fulfilling-your-dogs-mind).
+
+**Play.** A quick game of tug inside is one of my favourite hot-day outlets, and [letting your dog win at tug](https://www.canineconfidence.com.au/blog/why-you-should-let-your-dog-win-at-tug) is part of what makes it work. Build a few sits and a "ta" into the game while you're at it. If he struggles to let go, start with my guide to [teaching your dog to let go during play](https://www.canineconfidence.com.au/blog/teach-dog-let-go-play-brisbane).
+
+**Then switch off.** This is the bit people skip. Once he's done some sniffing, thinking and playing, give him a chance to settle and rest. A dog who can switch off copes with a run of hot days far better than one who's waiting all day for the walk that isn't coming. If he can't settle yet, my post on [how to teach your dog to settle](https://www.canineconfidence.com.au/blog/how-to-teach-your-dog-to-settle-brisbane) walks you through it.
+
+### Summer doesn't have to mean going backwards
+
+A lot of the behaviour I see pop up in summer, like barking, chewing and zoomies around the house, comes from a dog whose needs aren't being met because the usual walk dropped off. Swap some of it for nose work, training and play, keep the walks for the cooler ends of the day, and most dogs get through summer just fine.
+
+If you'd like a hand putting together a summer routine that suits your dog, I offer [walk and train sessions](https://www.canineconfidence.com.au/walking-adventure) as well as [behaviour and obedience coaching](https://www.canineconfidence.com.au/behaviour-obedience) at your place. I work with dogs right across the north side, including [Sandgate](https://www.canineconfidence.com.au/dog-training-sandgate), [Chermside](https://www.canineconfidence.com.au/dog-training-chermside) and [Aspley](https://www.canineconfidence.com.au/dog-training-aspley). It starts with a free 15-minute phone call, and if it's a good fit, an Initial Canine Success Assessment at your place.
+
+Tristan
+`,
+        imageUrl: "/attached_assets/summer-walk-brisbane-hero.webp",
+        readTime: "4 min read",
+        publishedAt: new Date("2026-12-08"),
+        tags: [],
+        slug: "dog-hot-weather-walks-brisbane"
       }
     ];
 
