@@ -168,9 +168,11 @@ export default function Footer() {
                 <div className="text-white">
                   <div className="font-medium">Training Hours</div>
                   <div className="text-sm mt-1 space-y-1">
-                    <div>Mon-Fri: 5:30am - 8pm</div>
-                    <div>Saturday: 7am - 5pm</div>
-                    <div>Sunday: Closed</div>
+                    <div>Mon & Wed: 5am - 8pm</div>
+                    <div>Tue & Thu: 6:30am - 8pm</div>
+                    <div>Fri: 5am - 6pm</div>
+                    <div>Sat: 5am - 5pm</div>
+                    <div>Sun: Closed</div>
                   </div>
                 </div>
               </li>

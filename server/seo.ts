@@ -55,14 +55,26 @@ const LOCAL_BUSINESS_SCHEMA = {
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      opens: "05:30",
+      dayOfWeek: ["Monday", "Wednesday"],
+      opens: "05:00",
       closes: "20:00",
     },
     {
       "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Tuesday", "Thursday"],
+      opens: "06:30",
+      closes: "20:00",
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: "Friday",
+      opens: "05:00",
+      closes: "18:00",
+    },
+    {
+      "@type": "OpeningHoursSpecification",
       dayOfWeek: "Saturday",
-      opens: "07:00",
+      opens: "05:00",
       closes: "17:00",
     },
     {

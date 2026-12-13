@@ -122,8 +122,10 @@ export default function ContactPage() {
                   <div>
                     <div className="font-semibold text-charcoal mb-1">Business Hours</div>
                     <div className="text-medium-grey space-y-1">
-                      <div>Monday to Friday: 5:30AM to 8PM</div>
-                      <div>Saturday: 7AM to 5PM</div>
+                      <div>Monday & Wednesday: 5AM to 8PM</div>
+                      <div>Tuesday & Thursday: 6:30AM to 8PM</div>
+                      <div>Friday: 5AM to 6PM</div>
+                      <div>Saturday: 5AM to 5PM</div>
                       <div>Sunday: Closed</div>
                     </div>
                   </div>
