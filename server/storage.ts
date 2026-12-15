@@ -2973,6 +2973,76 @@ Tristan
         publishedAt: new Date("2026-12-08"),
         tags: [],
         slug: "dog-hot-weather-walks-brisbane"
+      },
+      {
+        title: "Teaching your dog to wait at the kerb before you cross",
+        metaTitle: "Teaching your dog to wait at the kerb before you cross | Canine Confidence Brisbane",
+        author: "Tristan",
+        excerpt: "Does your dog pull you off the kerb into the road? How I teach the kerb wait, from a doorway at home to the driveway, quiet streets and busy spots.",
+        content: `# Teaching your dog to wait at the kerb before you cross
+
+If your dog pulls you straight off the kerb and into the road, you're not the only one. A lot of walks around North Brisbane have a moment where the lead goes tight at the edge of the footpath and the dog is already halfway across before you've looked for traffic. Most of the time nobody has shown him the edge of the footpath is a place to stop. Every crossing so far has been a rush to the other side, so that's what he expects.
+
+Waiting at the kerb is a small habit, but a useful one. It keeps him out of the road and gives him a clear job at every crossing.
+
+### Why he rushes the kerb
+
+Dogs repeat what works. If pulling forward at the kerb gets him across the road to the next smell, the next dog or the park, the pull gets stronger each time. The crossing itself is rewarding, so he learns to push for it.
+
+A dog who has never been asked to stop at an edge has no reason to. He just hasn't been taught where the walk pauses and who decides when it starts again.
+
+### Start at home, at a doorway
+
+I don't start at a real road. I start with a doorway inside the house, because it's the easiest version of the same idea: an edge he wants to go through, and a moment where he waits for you.
+
+1. Put the lead on and walk to a door with him beside you. Stop just before it and open the door.
+2. If he goes to push through, say uh-uh and close the door in front of him. The door does the blocking, so he can't get any further.
+3. Open it again. When he's waiting still with the door open, say ok.
+4. Then go through together and carry on.
+
+Keep each session to a few minutes and finish while he's still keen. Any position is fine, sitting, standing or lying down. What counts is that he stops at the edge and waits still until you say ok. After that, practise any time the chance arrives, every door, gate and kerb.
+
+Once the lounge room doorway is easy, move to the back door, then the front door, then the front gate. If he struggles at a new spot, go back to the last one that was easy and spend a few more sessions there before trying again.
+
+### The end of the driveway
+
+The end of the driveway, where it meets the footpath, is the step between home and the street. Walk down the driveway on the lead and stop at the edge. There's no door to block him here, so the lead does that job. If he pushes forward, say uh-uh and follow it with lead pressure so he stops. Once he's stopped and engaged with you, say ok and walk on.
+
+It's familiar, and there are usually no cars right there.
+
+### Quiet streets first
+
+When the driveway is easy, take it onto a quiet street around your own block, at a time of day when there's little traffic. Stop at the edge of the footpath before each crossing and say wait. If he keeps going, the lead pressure follows straight away to stop him. Once he's stopped and still, say ok and step off together.
+
+Every time you say uh-uh or wait, the lead backs it up, so the word always means stop. Once he's stopped, let the lead go slack again. A dog still leaning into the lead isn't really waiting, so give him a moment to settle before you say ok.
+
+Once he's stopping reliably with nothing going on, add a car going past while you wait, then a person walking by. Change one thing at a time. If he gets it wrong on a real walk, the answer is more practice in more places and the same rules every time, so that stopping at the edge always means the same thing whether you're at home or out on the street.
+
+In December, walk early in the morning or in the evening. If he's panting with a fat tongue hanging out the side of his mouth, finish the session. My guide to [walking your dog in a Brisbane summer](https://www.canineconfidence.com.au/blog/dog-hot-weather-walks-brisbane) has more on the heat.
+
+### Busier places last
+
+Busier crossings come last. Somewhere like the streets near the Sandgate shops, with more cars, people and dogs about, is a much harder test than your own block, so I'd save it until the quiet streets are easy. If he finds a busy spot too much, go back to a quieter street for a few walks and build up again.
+
+The same idea helps at the start of the walk. My post on [why your dog ignores you on walks](https://www.canineconfidence.com.au/blog/why-your-dog-ignores-you-on-walks) covers the small routine I use at the front door before you leave, and it pairs well with the kerb wait. If your dog pulls the whole way round, my guide on [why your dog pulls on the lead](https://www.canineconfidence.com.au/blog/why-dog-pulls-on-lead-brisbane) explains why pulling works for him and how I get a loose lead back.
+
+### If he ignores uh-uh
+
+If he blows straight past uh-uh at the doorway or the kerb, he may need a NO taught properly, and that's something I can help with. Check that the door or the lead is actually stopping him every time, because the follow-through is what makes the word mean something.
+
+### Getting help in North Brisbane
+
+If you'd like a hand with the kerb, the lead or anything else on your walks, I offer [behaviour and obedience coaching](https://www.canineconfidence.com.au/behaviour-obedience) at your place across the north side, including [Sandgate](https://www.canineconfidence.com.au/dog-training-sandgate), [Northgate](https://www.canineconfidence.com.au/dog-training-northgate) and [Chermside](https://www.canineconfidence.com.au/dog-training-chermside). If you've got a puppy who's just starting to walk on a lead, [The Confident Start Program](https://www.canineconfidence.com.au/puppy) is where I'd start.
+
+My last sessions for the year are on Thursday 24 December, and I'm taking a break until Monday 11 January, so if you'd like help before then, get in touch this week. It starts with a free 15-minute phone call, and if it's a good fit, an Initial Canine Success Assessment at your place.
+
+Tristan
+`,
+        imageUrl: "/attached_assets/dog-wait-at-kerb-brisbane-hero.webp",
+        readTime: "5 min read",
+        publishedAt: new Date("2026-12-15"),
+        tags: [],
+        slug: "dog-wait-at-kerb-brisbane"
       }
     ];
 
