@@ -3043,6 +3043,63 @@ Tristan
         publishedAt: new Date("2026-12-15"),
         tags: [],
         slug: "dog-wait-at-kerb-brisbane"
+      },
+      {
+        title: "Your first week with a new puppy: what actually matters",
+        metaTitle: "Your first week with a new puppy: what actually matters | Canine Confidence Brisbane",
+        author: "Tristan",
+        excerpt: "Bringing a new puppy home in Brisbane? Skip the overwhelming outings and focus on sleep, simple daily rhythm, calm handling, and clear habits from day one.",
+        content: `# Your first week with a new puppy: what actually matters
+
+The first week with a new puppy is exciting, and it is also the week where most new owners accidentally do too much.
+
+Your puppy has just left his mum, his littermates, and the only place he has ever known. Everything in your house smells new, sounds new, and moves faster than he is used to. Before you worry about fancy commands or taking him everywhere in North Brisbane, a few quiet basics will do far more for him.
+
+## Keep his world small for the first few days
+
+Give your puppy time to settle into your house before you invite half the street over or carry him through every shopping centre.
+
+Set up a quiet sleeping area, such as a crate or playpen in a low-traffic spot, where he can rest without kids or adults constantly waking him up. Young puppies need far more sleep than most people expect. When a puppy gets nippy, wild, and unable to listen, he is usually overtired rather than under-exercised.
+
+Keeping his space manageable also stops him from practising bad habits behind your back. If he cannot roam the whole house unsupervised, he cannot chew power cords or sneak behind the couch to toilet.
+
+## Build a simple daily rhythm
+
+Puppies do best when the day feels predictable. You do not need a rigid timetable down to the minute, just a steady pattern he can rely on.
+
+Take him straight out to his toilet spot every time he wakes up, finishes eating or drinking, or finishes a short burst of play. Stay quiet and boring until he goes, then mark it and let him come back inside. Short, calm stretches of awake time followed by proper naps will keep his brain steady and make toilet training much faster.
+
+## Keep early training simple
+
+You do not need twenty-minute obedience drills with an eight-week-old puppy. What you do want is gentle clarity from day one.
+
+Keep interactions calm, reward the choices you want to see again, and quietly block the ones you do not want before they turn into habits. Start getting him comfortable with basic touch around his paws, ears, collar, and mouth in short, easy moments at home. If you want a step-by-step look at that side of things, I put together a guide on [getting your puppy comfortable with handling for the vet and groomer](https://www.canineconfidence.com.au/blog/puppy-handling-vet-groomer-brisbane).
+
+Build everything in small steps at home first. Once something is easy in the lounge room, you can slowly take it into the yard, the driveway, and later on quiet streets.
+
+## Socialisation does not mean greeting everyone
+
+One of the biggest traps in the first few weeks is thinking socialisation means letting every neighbour, child, and dog crowd your puppy.
+
+Real socialisation is teaching your puppy that the world is normal and safe, and that he can stay calm and neutral around new sights and sounds without having to rush up to everyone. Watching traffic, prams, and other dogs calmly from a comfortable distance teaches him far more than being overwhelmed in a busy park. I cover this in more detail in [why puppy socialisation is not about meeting more dogs](https://www.canineconfidence.com.au/blog/puppy-socialisation-not-about-meeting-more-dogs).
+
+## Watch the Brisbane summer heat
+
+If you have brought a puppy home in December or January, remember that Brisbane heat hits young dogs hard. Keep outdoor time short, stick to shaded grass during the hotter parts of the day, and check the footpath before he walks on it. You can read my practical summer checklist in [walking your dog in a Brisbane summer](https://www.canineconfidence.com.au/blog/dog-hot-weather-walks-brisbane).
+
+As he gets a little older, teaching him how to switch off and relax will also pay off for years to come. You can read how I approach that in [how to teach your dog to settle](https://www.canineconfidence.com.au/blog/how-to-teach-your-dog-to-settle-brisbane).
+
+## Start off on the right foot
+
+Getting the first few weeks right saves months of unlearning later. I work one-on-one with puppy owners across North Brisbane, including [dog training in Chermside](https://www.canineconfidence.com.au/dog-training-chermside), [dog training in Sandgate](https://www.canineconfidence.com.au/dog-training-sandgate), and [dog training in Aspley](https://www.canineconfidence.com.au/dog-training-aspley).
+
+If you want a clear plan tailored to your puppy and your household, take a look at [The Confident Start Program](https://www.canineconfidence.com.au/puppy). You can also [get in touch](https://www.canineconfidence.com.au/contact) to book a free 15-minute phone consult, and if it looks like a good fit I will book in your Initial Canine Success Assessment.
+`,
+        imageUrl: "/attached_assets/first-week-with-a-new-puppy-brisbane-hero.webp",
+        readTime: "4 min read",
+        publishedAt: new Date("2026-12-23"),
+        tags: [],
+        slug: "first-week-with-a-new-puppy-brisbane"
       }
     ];
 
