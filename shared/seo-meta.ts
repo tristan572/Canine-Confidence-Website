@@ -1,3 +1,4 @@
+import { GOOGLE_REVIEW_COUNT } from "./social-proof";
 export interface PageMeta {
   title: string;
   description: string;
@@ -86,7 +87,7 @@ export const STATIC_META: Record<string, PageMeta> = {
   "/dog-training-chermside": {
     title: "Dog Training Chermside & Kedron | Canine Confidence",
     description:
-      "Professional in-home dog training. I come to you in Chermside and across North Brisbane. 39 Google reviews. Book a free 15-minute call.",
+      `Professional in-home dog training. I come to you in Chermside and across North Brisbane. ${GOOGLE_REVIEW_COUNT} Google reviews. Book a free 15-minute call.`,
     canonicalPath: "/dog-training-chermside",
   },
   "/dog-training-sandgate": {
@@ -104,13 +105,13 @@ export const STATIC_META: Record<string, PageMeta> = {
   "/dog-training-aspley": {
     title: "Dog Training Aspley & Carseldine | Canine Confidence",
     description:
-      "Professional in-home dog training. I come to you in Aspley and across North Brisbane. 39 Google reviews. Book a free 15-minute call.",
+      `Professional in-home dog training. I come to you in Aspley and across North Brisbane. ${GOOGLE_REVIEW_COUNT} Google reviews. Book a free 15-minute call.`,
     canonicalPath: "/dog-training-aspley",
   },
   "/dog-training-ascot": {
     title: "Dog Training Ascot, Hamilton & Hendra | Canine Confidence",
     description:
-      "Professional in-home dog training. I come to you in Ascot and across North Brisbane. 39 Google reviews. Book a free 15-minute call.",
+      `Professional in-home dog training. I come to you in Ascot and across North Brisbane. ${GOOGLE_REVIEW_COUNT} Google reviews. Book a free 15-minute call.`,
     canonicalPath: "/dog-training-ascot",
   },
   "/local-resources": {
