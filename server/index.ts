@@ -47,6 +47,30 @@ app.use((req, res, next) => {
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 
+// Permanent redirects for old or mistyped URLs, applied before routes and
+// static files so both development and production behave the same.
+// - /products (the old shop page) now lives at /services.
+// - Trailing slashes are normalised: /contact/ -> /contact (query preserved).
+// Only GET/HEAD are redirected so form POSTs are never turned into GETs, and
+// /api/* is left alone.
+app.use((req, res, next) => {
+  if (req.method !== "GET" && req.method !== "HEAD") return next();
+  const { path: pathname } = req;
+  if (pathname.startsWith("/api/")) return next();
+
+  const queryIndex = req.originalUrl.indexOf("?");
+  const query = queryIndex === -1 ? "" : req.originalUrl.slice(queryIndex);
+  const trimmed = pathname.length > 1 ? pathname.replace(/\/+$/, "") || "/" : pathname;
+
+  if (trimmed === "/products") {
+    return res.redirect(301, `/services${query}`);
+  }
+  if (trimmed !== pathname) {
+    return res.redirect(301, `${trimmed}${query}`);
+  }
+  next();
+});
+
 // The admin page has no client-side login; gate it at the server so the
 // management UI and its data aren't reachable by an unauthenticated visitor.
 app.use("/admin", requireAdminAuth);

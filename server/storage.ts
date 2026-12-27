@@ -2658,7 +2658,7 @@ I work alongside that advice rather than instead of it, so if your vet suggests 
 
 Whether you're in [Aspley](https://www.canineconfidence.com.au/dog-training-aspley), down near [Sandgate](https://www.canineconfidence.com.au/dog-training-sandgate) or anywhere else on the north side, I can come to you and help you set up a storm plan that suits your house and your dog, as part of my [behaviour training](https://www.canineconfidence.com.au/behaviour-obedience). I won't promise you he'll never be scared of storms again, but I can help you make each one a lot easier on both of you.
 
-Every new client starts with a [free 15-minute phone call](https://www.canineconfidence.com.au/contact) where you tell me what's going on and I'll tell you honestly whether I can help. If it's a good fit, [I'll book an Initial Canine Success Assessment](https://canineconfidence.simplybook.net/) and I'll work through it with you at your place.`,
+Every new client starts with a [free 15-minute phone call](https://www.canineconfidence.com.au/contact) where you tell me what's going on and I'll tell you honestly whether I can help. If it's a good fit, [I'll book an Initial Canine Success Assessment](https://canineconfidence.simplybook.net/v2/#book/service/16/count/1/) and I'll work through it with you at your place.`,
         imageUrl: "/attached_assets/dog-scared-of-storms-brisbane-hero.webp",
         readTime: "6 min read",
         publishedAt: new Date("2026-10-27"),
@@ -2909,7 +2909,7 @@ If your dog is older and already struggles with nail trims, ears or the vet, the
 
 Handling is one part of raising a puppy who can cope with the world. It works alongside calm exposure to new places and people (I wrote about [why puppy socialisation isn't about meeting more dogs](https://www.canineconfidence.com.au/blog/puppy-socialisation-not-about-meeting-more-dogs)) and plenty of rest, because an overtired puppy finds everything harder (more on that in [tired isn't the same as fulfilled](https://www.canineconfidence.com.au/blog/tired-isnt-the-same-as-fulfilled)).
 
-If you've got a new puppy and want help getting these foundations in place at home, I come to you across North Brisbane, including [Aspley](https://www.canineconfidence.com.au/dog-training-aspley), [Chermside](https://www.canineconfidence.com.au/dog-training-chermside) and [Sandgate](https://www.canineconfidence.com.au/dog-training-sandgate). Have a look at [The Confident Start Program](https://www.canineconfidence.com.au/puppy), or [book a free 15-minute phone call](https://canineconfidence.simplybook.net/) and I'll talk it through with you.
+If you've got a new puppy and want help getting these foundations in place at home, I come to you across North Brisbane, including [Aspley](https://www.canineconfidence.com.au/dog-training-aspley), [Chermside](https://www.canineconfidence.com.au/dog-training-chermside) and [Sandgate](https://www.canineconfidence.com.au/dog-training-sandgate). Have a look at [The Confident Start Program](https://www.canineconfidence.com.au/puppy), or [book a free 15-minute phone call](https://www.canineconfidence.com.au/contact) and I'll talk it through with you.
 
 Tristan
 `,

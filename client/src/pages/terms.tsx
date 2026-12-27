@@ -1,9 +1,11 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
+import { StaticSEO } from "@/components/SEO";
 
 export default function Terms() {
   return (
     <div className="min-h-screen">
+      <StaticSEO path="/terms" />
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-3xl">
           <div className="mb-12">

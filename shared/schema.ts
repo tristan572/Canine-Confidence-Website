@@ -150,10 +150,27 @@ export const insertBookingSchema = createInsertSchema(bookings).omit({
   createdAt: true,
 });
 
+// Shared by the consultation pop-up (client) and POST /api/consultations (server),
+// so blank or whitespace-only details are rejected in both places.
 export const insertConsultationSchema = createInsertSchema(consultations).omit({
   id: true,
   status: true,
   createdAt: true,
+}).extend({
+  clientName: z.string().trim().min(1, "Please enter your name"),
+  clientEmail: z
+    .string()
+    .trim()
+    .min(1, "Please enter your email address")
+    .email("Please enter a valid email address"),
+  // Lenient on purpose: accepts local and international formats such as
+  // "0409 521 358", "(07) 1234 5678" or "+61 409 521 358".
+  clientPhone: z
+    .string()
+    .trim()
+    .min(1, "Please enter your phone number")
+    .regex(/^[+\d(][\d\s()+.-]*$/, "Please enter a valid phone number")
+    .refine((value) => value.replace(/\D/g, "").length >= 6, "Please enter a valid phone number"),
 });
 
 export const SERVICE_AREA_QUESTION =
@@ -169,8 +186,18 @@ export const insertContactSubmissionSchema = createInsertSchema(contactSubmissio
   status: true,
   createdAt: true,
 }).extend({
+  // Shared by the /contact form (client) and POST /api/contact (server).
+  name: z.string().trim().min(1, "Please enter your name"),
+  email: z
+    .string()
+    .trim()
+    .min(1, "Please enter your email address")
+    .email("Please enter a valid email address"),
   serviceArea: z.enum(["home", "meet", "virtual"], {
     errorMap: () => ({ message: "Please let me know if you can do a session in my area" }),
+  }),
+  agreeToTerms: z.literal(true, {
+    errorMap: () => ({ message: "Please agree to the terms and conditions" }),
   }),
 });
 
